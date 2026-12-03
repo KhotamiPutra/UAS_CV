@@ -1,0 +1,15 @@
+item {
+    name: "IC",
+    id: 1,
+    display_name: "IC"
+}
+item {
+    name: "led",
+    id: 2,
+    display_name: "led"
+}
+item {
+    name: "resistor",
+    id: 3,
+    display_name: "resistor"
+}
